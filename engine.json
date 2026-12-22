@@ -1,0 +1,42 @@
+{
+  "schema": 2,
+  "id": "syndina",
+  "name": "Syndina",
+  "version": "0.0.7",
+  "foundation_version": "0.0.1",
+  "package": "syndina",
+  "api_version": 3,
+  "publisher_id": "brunonlinespace",
+  "repository": "https://github.com/brunonlinespace/syndina",
+  "logo": "assets/branding/syndina.png",
+  "documentation": "README.md",
+  "entry_point": "entry:describe_workspace",
+  "modules": [
+    "workspace",
+    "feed_engine",
+    "enclosure_downloader",
+    "provider_store",
+    "provider_catalogue",
+    "cli"
+  ],
+  "dependencies": [
+    "requests",
+    "feedparser"
+  ],
+  "optional_dependencies": [],
+  "version_requirements": [
+    [
+      "requests",
+      "2.33",
+      "3"
+    ],
+    [
+      "feedparser",
+      "6.0.11",
+      "7"
+    ]
+  ],
+  "commands": {
+    "--syndina-fetch": "entry:fetch_command"
+  }
+}
